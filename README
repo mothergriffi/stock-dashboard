@@ -1,0 +1,25 @@
+# 📈 Stock Price Dashboard
+
+Dashboard interaktif untuk analisis harga saham dan prediksi 7 hari ke depan menggunakan Machine Learning.
+
+## Fitur
+- Ambil data saham real-time dari Yahoo Finance
+- Grafik interaktif dengan Moving Average 7 dan 30 hari
+- Volume bar chart
+- Prediksi harga 7 hari ke depan dengan Linear Regression
+- Metric cards: harga sekarang, perubahan harian, 52-week high/low
+
+## Teknologi
+- Python
+- Streamlit
+- yFinance
+- Plotly
+- Scikit-learn
+- Pandas
+
+## Cara Menjalankan
+pip install -r requirements.txt
+streamlit run app.py
+
+## Disclaimer
+Hasil prediksi bukan rekomendasi investasi.
